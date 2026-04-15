@@ -1,0 +1,18 @@
+[
+    {
+        "destination": "Berhampur",
+        "name": "Hirakhand Express",
+        "seats": [
+            [
+                {
+                    "aadharCard": "45869654875452",
+                    "name": "subham",
+                    "userId": "8564"
+                }
+            ]
+        ],
+        "source": "Berhampur",
+        "time": 1746512644,
+        "vehicleId": "123"
+    }
+]
